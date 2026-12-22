@@ -1,6 +1,14 @@
 # Animals-10 : CNN entraîné de zéro vs transfert d'apprentissage
 
-Master IA · Cohorte de mars · Partie 7 et devoir. **Auteur : _(Prénom Nom)_** · **Vidéo : _(lien)_**
+Master IA · Cohorte de mars · Partie 7 et devoir.
+
+## Auteur
+
+| | |
+|---|---|
+| **Nom** | POULI |
+| **Prénom** | Epiphane-Gédéon |
+| **Vidéo de présentation** | _(lien de la vidéo)_ |
 
 Classification d'images d'animaux en **10 classes** (Animals-10). On compare :
 

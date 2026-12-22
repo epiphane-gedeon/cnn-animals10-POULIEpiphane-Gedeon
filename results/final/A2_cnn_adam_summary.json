@@ -1,0 +1,24 @@
+{
+  "name": "A2_cnn_adam",
+  "model_cfg": {
+    "arch": "cnn",
+    "dropout": 0.5
+  },
+  "optimizer": "adam",
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "scheduler": "cosine",
+  "batch_size": 64,
+  "max_epochs": 15,
+  "patience": 5,
+  "epochs_run": 15,
+  "best_epoch": 15,
+  "best_val_f1": 0.7245452515009841,
+  "best_val_acc": 0.745607333842628,
+  "trainable_params": 981802,
+  "total_params": 981802,
+  "train_images": 18325,
+  "train_time_s": 1660.0426423959998,
+  "device": "Tesla T4",
+  "seed": 42
+}

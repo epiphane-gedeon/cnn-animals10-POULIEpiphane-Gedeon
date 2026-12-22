@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "split": "70/15/15 stratifié",
+  "n_kept": 26179,
+  "n_excluded": 0,
+  "dataset": "alessiocorrado99/animals10 (version et date de téléchargement à noter dans le README)"
+}

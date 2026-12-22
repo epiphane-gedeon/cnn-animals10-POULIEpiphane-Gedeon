@@ -1,0 +1,25 @@
+{
+  "name": "B2_resnet_adam",
+  "model_cfg": {
+    "arch": "resnet18",
+    "dropout": 0.3,
+    "unfreeze": "layer4"
+  },
+  "optimizer": "adam",
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "scheduler": "cosine",
+  "batch_size": 64,
+  "max_epochs": 15,
+  "patience": 5,
+  "epochs_run": 15,
+  "best_epoch": 13,
+  "best_val_f1": 0.9740225701327591,
+  "best_val_acc": 0.9760631525337408,
+  "trainable_params": 8398858,
+  "total_params": 11181642,
+  "train_images": 18325,
+  "train_time_s": 1615.7781559609994,
+  "device": "Tesla T4",
+  "seed": 42
+}

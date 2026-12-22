@@ -1,0 +1,25 @@
+{
+  "name": "B1_resnet_sgd_lr0.01",
+  "model_cfg": {
+    "arch": "resnet18",
+    "dropout": 0.3,
+    "unfreeze": "layer4"
+  },
+  "optimizer": "sgd",
+  "lr": 0.01,
+  "weight_decay": 0.0001,
+  "scheduler": "none",
+  "batch_size": 64,
+  "max_epochs": 3,
+  "patience": 3,
+  "epochs_run": 3,
+  "best_epoch": 2,
+  "best_val_f1": 0.9543088321613956,
+  "best_val_acc": 0.9600203717850777,
+  "trainable_params": 8398858,
+  "total_params": 11181642,
+  "train_images": 5497,
+  "train_time_s": 131.73570343100027,
+  "device": "Tesla T4",
+  "seed": 42
+}

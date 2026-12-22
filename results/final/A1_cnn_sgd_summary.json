@@ -1,0 +1,24 @@
+{
+  "name": "A1_cnn_sgd",
+  "model_cfg": {
+    "arch": "cnn",
+    "dropout": 0.5
+  },
+  "optimizer": "sgd",
+  "lr": 0.01,
+  "weight_decay": 0.0001,
+  "scheduler": "cosine",
+  "batch_size": 64,
+  "max_epochs": 15,
+  "patience": 5,
+  "epochs_run": 15,
+  "best_epoch": 15,
+  "best_val_f1": 0.6933461536638243,
+  "best_val_acc": 0.7206518971224853,
+  "trainable_params": 981802,
+  "total_params": 981802,
+  "train_images": 18325,
+  "train_time_s": 1616.1662057110002,
+  "device": "Tesla T4",
+  "seed": 42
+}

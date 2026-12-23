@@ -8,7 +8,7 @@ Master IA · Cohorte de mars · Partie 7 et devoir.
 |---|---|
 | **Nom** | POULI |
 | **Prénom** | Epiphane-Gédéon |
-| **Vidéo de présentation** | _(lien de la vidéo)_ |
+| **Vidéo de présentation** | <https://youtu.be/getgamqLEpw> |
 
 Classification d'images d'animaux en **10 classes** (Animals-10). On compare :
 
